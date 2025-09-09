@@ -1,0 +1,1 @@
+﻿E:\大学\2023 Spring\Tutor\CSCI 62\SocialNetworkUI\SocialNetworkUI\SocialNetworkUI.vcxproj(50,5): error MSB4019: 找不到导入的项目“E:\大学\2023 Spring\Tutor\CSCI 62\SocialNetworkUI\SocialNetworkUI\QtMsBuild\Qt.props”。请确认 Import 声明“E:\大学\2023 Spring\Tutor\CSCI 62\SocialNetworkUI\SocialNetworkUI\QtMsBuild\Qt.props”中的表达式正确，且文件位于磁盘上。
