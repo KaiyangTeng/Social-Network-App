@@ -2,6 +2,11 @@
 
 A comprehensive social network application built with C++ and Qt framework, featuring user management, friend relationships, post sharing, and advanced graph algorithms for social network analysis.
 
+<p align="center">
+  <img src="images/screenshot.png" width="600"/>
+</p>
+
+
 ## Features
 
 ### Core Functionality
